@@ -1,0 +1,37 @@
+<tr>
+    <td>{{_id}}</td>
+    <td>
+        <select name="ubezpieczony">
+            <option value="TAK">TAK</option>
+            <option value="NIE">NIE</option>
+            <option value="BRAK">BRAKDANYCH</option>
+        </select>
+    </td>
+    <td>
+        <select name="benzyna">
+            <option value="TAK">TAK</option>
+            <option value="NIE">NIE</option>
+            <option value="BRAK">BRAKDANYCH</option>
+        </select>
+    </td>
+    <td>
+        <select name="uszkodzony">
+            <option value="TAK">TAK</option>
+            <option value="NIE">NIE</option>
+            <option value="BRAK">BRAKDANYCH</option>
+        </select>
+    </td>
+    <td>
+        <select name="naped4x4">
+            <option value="TAK">TAK</option>
+            <option value="NIE">NIE</option>
+            <option value="BRAK">BRAKDANYCH</option>
+        </select>
+    </td>
+    <td>
+        <button type="submit" class="btn btn-danger" name="id" value={{_id}} formaction="/updateCar">UPDATE</button>
+    </td>
+    <td>
+        <button type="submit" class="btn btn-dark" formaction="/editCars">CANCEL</button>
+    </td>
+</tr>

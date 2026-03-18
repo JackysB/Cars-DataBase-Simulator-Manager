@@ -1,0 +1,40 @@
+{{> navigation}}
+<div class="container-md my-3">
+    <h1>add car page</h1>
+    {{#if context}}
+    <div class="alert alert-success" role="alert">
+        {{context}}
+    </div>
+    {{/if}}
+    <form action="/addCars" method="POST">
+        <div class="row gap-3">
+            <div class="col-sm-12">
+                <input class="form-check-input" type="checkbox" id="ubezpieczony" name="ubezpieczony">
+                <label class="form-check-label" for="ubezpieczony">
+                    ubezpieczony
+                </label>
+            </div>
+            <div class="col-sm-12">
+                <input class="form-check-input" type="checkbox" id="benzyna" name="benzyna">
+                <label class="form-check-label" for="benzyna">
+                    benzyna
+                </label>
+            </div>
+            <div class="col-sm-12">
+                <input class="form-check-input" type="checkbox" id="uszkodzony" name="uszkodzony">
+                <label class="form-check-label" for="uszkodzony">
+                    uszkodzony
+                </label>
+            </div>
+            <div class="col-sm-12">
+                <input class="form-check-input" type="checkbox" id="napęd 4x4" name="naped4x4">
+                <label class="form-check-label" for="napęd 4x4">
+                    napęd 4x4
+                </label>
+            </div>
+            <div class="col-sm-12">
+                <button type="submit" class="btn btn-dark">add</button>
+            </div>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,17 @@
+{{> navigation}}
+<div class="container-md my-3">
+    <h1>car list page</h1>
+    <table class="table">
+        <tr>
+            <th scope="col">_id</th>
+            <th scope="col">ubezpieczony</th>
+            <th scope="col">benzyna</th>
+            <th scope="col">uszkodzony</th>
+            <th scope="col">naped4x4</th>
+            <th scope="col"></th>
+        </tr>
+        {{#each context}}
+        {{>listItem}}
+        {{/each}}
+    </table>
+</div>

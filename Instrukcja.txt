@@ -1,0 +1,3 @@
+npm install express
+npm install nedb
+npm install express-handlebars@5.3.5
